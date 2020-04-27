@@ -9,17 +9,17 @@
 - 리퀘스트 
 
 ```
-GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/main
+GET : http://15.164.33.98/api/sidedish/main
 ``` 
 
 - 리스폰스 
 
 ```
 {
-    "statusCode": 200,
+    "statusCode": "Ok",
     "body": [
         {
-            "detail_hash": "HBDEF",
+            "detail_hash": "1",
             "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
             "alt": "[미노리키친] 규동 250g",
             "delivery_type": [
@@ -34,36 +34,22 @@ GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminc
                 "이벤트특가"
             ]
         },
-        {
-            "detail_hash": "HDF73",
-            "image": "http://public.codesquad.kr/jk/storeapp/data/7674311a02ba7c88675f3186ddaeef9e.jpg",
-            "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-            "delivery_type": [
-                "새벽배송",
-                "전국택배"
-            ],
-            "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
-            "description": "편식하는 아이도 좋아하는 건강한 연근조림",
-            "s_price": "5,500원"
-        },
-        
-        중략...          
  
+       중략 ... 
+'
         {
-            "detail_hash": "HF778",
-            "image": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
-            "alt": "[소중한식사] 골뱅이무침 195g",
+            "detail_hash": "8",
+            "image": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
+            "alt": "[빅마마의밥친구] 비빔오징어 150g",
             "delivery_type": [
                 "새벽배송",
                 "전국택배"
             ],
-            "title": "[소중한식사] 골뱅이무침 195g",
-            "description": "매콤새콤달콤, 반찬으로도 안주로도 좋은",
-            "n_price": "7,000",
-            "s_price": "6,300원",
-            "badge": [
-                "이벤트특가"
-            ]
+            "title": "[빅마마의밥친구] 비빔오징어 150g",
+            "description": "달콤한 신야초발효액이 포인트!",
+            "n_price": null,
+            "s_price": "5,000원",
+            "badge": []
         }
     ]
 }
@@ -79,16 +65,16 @@ GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminc
 - 리퀘스트 
 
 ```
-GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/main/{hash_code}
+GET : http://15.164.33.98/api/sidedish/main/{id}
 
-ex) https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/main/HBDEF
+ex) http://15.164.33.98/api/sidedish/main/1
 ``` 
 
 - 리스폰스 
 
 ```
 {
-    "detail_hash": "HBDEF",
+    "detail_hash": "1",
     "image": "http://public.codesquad.kr/jk/storeapp/data/2d3f99a9a35601f4e98837bc4d39b2c8.jpg",
     "alt": "[미노리키친] 규동 250g",
     "delivery_type": [
@@ -117,17 +103,17 @@ ex) https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/bamincha
 - 리퀘스트 
 
 ```
-GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/soup
+GET : http://15.164.33.98/api/sidedish/soup
 ```
 
 - 리스폰스 
 
 ```
 {
-    "statusCode": 200,
+    "statusCode": "Ok",
     "body": [
         {
-            "detail_hash": "H72C3",
+            "detail_hash": "9",
             "image": "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
             "alt": "[수하동] 특곰탕 850g",
             "delivery_type": [
@@ -142,11 +128,11 @@ GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminc
                 "이벤트특가"
             ]
         },
-        
-        중략 ....
-        
+
+        중략 ..
+
         {
-            "detail_hash": "HFFF9",
+            "detail_hash": "16",
             "image": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
             "alt": "[마더앤찬] 명란감자국  630ml",
             "delivery_type": [
@@ -175,16 +161,16 @@ GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminc
 - 리퀘스트 
 
 ```
-GET : https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/main/{hash_code}
+GET : http://15.164.33.98/api/sidedish/soup/{id}
 
-ex) https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/soup/H72C3
+ex) http://15.164.33.98/api/sidedish/soup/9
 ```
 
 - 리스폰스 
 
 ```
 {
-    "detail_hash": "H72C3",
+    "detail_hash": "9",
     "image": "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
     "alt": "[수하동] 특곰탕 850g",
     "delivery_type": [
@@ -198,6 +184,110 @@ ex) https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/bamincha
     "badge": [
         "이벤트특가"
     ]
+}
+```
+
+</details>
+
+## 사이드
+
+<details markdown="1">
+<summary>전체 조회</summary>
+
+### 전체 조회 
+
+- 리퀘스트 
+
+```
+GET : http://15.164.33.98/api/sidedish/side
+```
+
+- 리스폰스 
+
+```
+{
+    "statusCode": "Ok",
+    "body": [
+        {
+            "detail_hash": "17",
+            "image": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
+            "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "delivery_type": [
+                "새벽배송",
+                "전국택배"
+            ],
+            "title": "[마샐미디쉬] 유자소스 연근무침 250g",
+            "description": "향긋한 유자향과 아삭한 연근",
+            "n_price": null,
+            "s_price": "6,500원",
+            "badge": []
+        },
+        {
+            "detail_hash": "18",
+            "image": "http://public.codesquad.kr/jk/storeapp/data/e5646e5fc09a01a9243979b229e0572b.jpg",
+            "alt": "[동네부엌] 쇠고기야채장조림 200g",
+            "delivery_type": [
+                "새벽배송",
+                "전국택배"
+            ],
+            "title": "[동네부엌] 쇠고기야채장조림 200g",
+            "description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
+            "n_price": null,
+            "s_price": "7,400원",
+            "badge": []
+        },
+
+        중략 ... 
+
+        {
+            "detail_hash": "24",
+            "image": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
+            "alt": "[너의반찬] 미소된장 고추무침 200g",
+            "delivery_type": [
+                "새벽배송",
+                "전국택배"
+            ],
+            "title": "[너의반찬] 미소된장 고추무침 200g",
+            "description": "고소한 양념 때문에 손이 자꾸 가요",
+            "n_price": null,
+            "s_price": "4,500원",
+            "badge": []
+        }
+    ]
+}
+```
+
+</details>
+
+<details markdown="1">
+<summary>1건 조회</summary>
+
+### 1건 조회 
+
+- 리퀘스트 
+
+```
+GET : http://15.164.33.98/api/sidedish/side/{id}
+
+ex) http://15.164.33.98/api/sidedish/side/17
+```
+
+- 리스폰스 
+
+```
+{
+    "detail_hash": "17",
+    "image": "http://public.codesquad.kr/jk/storeapp/data/fdb0d5fcfb86e332505785225a6d9ade.jpg",
+    "alt": "[마샐미디쉬] 유자소스 연근무침 250g",
+    "delivery_type": [
+        "새벽배송",
+        "전국택배"
+    ],
+    "title": "[마샐미디쉬] 유자소스 연근무침 250g",
+    "description": "향긋한 유자향과 아삭한 연근",
+    "n_price": null,
+    "s_price": "6,500원",
+    "badge": []
 }
 ```
 
